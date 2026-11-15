@@ -9,7 +9,7 @@ keywords = ["keyword1", "keyword2"]
 showFullContent = false
 readingTime = false
 hideComments = true
-info = "Markdown 炸了。我在想办法修。\n\n这能换行吗？"
+info = "陌生的今日，熟悉的明天。"
 +++
 
 往年回顾 [年终总结 茜の鼓動](/Aya-Blogs/posts/annual2024)
